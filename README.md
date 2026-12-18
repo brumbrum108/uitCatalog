@@ -2,7 +2,11 @@
 
 Kỳ tới học gì? Thử xếp môn theo từng học kỳ, kiểm tra những môn còn thiếu và xem GPA dự kiến trước khi chốt kế hoạch.
 
-**[Mở Study Planner](https://uitcatalog.vercel.app/)** · [Xem video giới thiệu (32 giây)](docs/media/UIT-Study-Planner-v2.mp4)
+**[Mở Study Planner](https://uitcatalog.vercel.app/)** 
+
+https://github.com/user-attachments/assets/fc7799f0-ff77-4cf8-a364-4ab55f787b3b
+
+
 
 [![Kỳ này học gì? Bấm để xem video giới thiệu UIT Study Planner](docs/media/uit-planner.png)](docs/media/UIT-Study-Planner-v2.mp4)
 
